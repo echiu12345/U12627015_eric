@@ -53,3 +53,6 @@ data/processed/**/*.json
 *.sqlite3
 *.db
 .venv
+# Week 10：模型與向量檔不上傳
+models/
+data/embeddings/
